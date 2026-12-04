@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "1.3.1",
-  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v1.3.1/AlfaQ.apk",
-  "changelog": "Motor P2P nativo, icono estilo Netflix, ficha detallada (director, actores, genero, sinopsis), Favoritos y Filtros."
+  "versionCode": 6,
+  "versionName": "1.3.2",
+  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v1.3.2/AlfaQ.apk",
+  "changelog": "Búfer P2P optimizado para archivos grandes, botón Favorito corregido y logo AlfaQ en la cabecera."
 }
