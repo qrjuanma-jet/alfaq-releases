@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "2.2.0",
-  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v2.2.0/AlfaQ.apk",
-  "changelog": "Catálogo dinámico, nueva pestaña Para Ti con similares a tus Favoritos, Subtítulos OFF + botón CC, Audio, Cast TV y comprobación OTA mejorada."
+  "versionCode": 13,
+  "versionName": "2.3.0",
+  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v2.3.0/AlfaQ.apk",
+  "changelog": "Estabilidad P2P real (packs series + ExoPlayer 45s), Historial Continuar Viendo, nombre de serie siempre visible, Google TV D-Pad y Búsqueda por Voz 🎤."
 }
