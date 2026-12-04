@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "2.0.0",
-  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v2.0.0/AlfaQ.apk",
-  "changelog": "Experiencia Netflix: reproducción directa en 1 toque con barra horizontal, audio Castellano automático y arranque P2P ultrarrápido."
+  "versionCode": 11,
+  "versionName": "2.1.0",
+  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v2.1.0/AlfaQ.apk",
+  "changelog": "Estabilidad P2P MKV/MP4 mejorada, Subtítulos OFF por defecto con botón CC, selector Audio, botón Cast TV y texto Cargando serie."
 }
