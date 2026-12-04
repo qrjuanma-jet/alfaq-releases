@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "1.3.2",
-  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v1.3.2/AlfaQ.apk",
-  "changelog": "Búfer P2P optimizado para archivos grandes, botón Favorito corregido y logo AlfaQ en la cabecera."
+  "versionCode": 7,
+  "versionName": "1.4.0",
+  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v1.4.0/AlfaQ.apk",
+  "changelog": "⚡ Reproducción Fluida Multi-Fuente en paralelo, Swarm Booster (14 trackers) y Watchdog Anti-Cortes con failover automático."
 }
