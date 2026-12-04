@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "2.1.0",
-  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v2.1.0/AlfaQ.apk",
-  "changelog": "Estabilidad P2P MKV/MP4 mejorada, Subtítulos OFF por defecto con botón CC, selector Audio, botón Cast TV y texto Cargando serie."
+  "versionCode": 12,
+  "versionName": "2.2.0",
+  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v2.2.0/AlfaQ.apk",
+  "changelog": "Catálogo dinámico, nueva pestaña Para Ti con similares a tus Favoritos, Subtítulos OFF + botón CC, Audio, Cast TV y comprobación OTA mejorada."
 }
