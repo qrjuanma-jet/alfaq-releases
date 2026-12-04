@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "1.4.0",
-  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v1.4.0/AlfaQ.apk",
-  "changelog": "⚡ Reproducción Fluida Multi-Fuente en paralelo, Swarm Booster (14 trackers) y Watchdog Anti-Cortes con failover automático."
+  "versionCode": 8,
+  "versionName": "1.5.0",
+  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v1.5.0/AlfaQ.apk",
+  "changelog": "Botón Compartir en cabecera para enviar el mini-instalador AlfaQ (1.5 MB) por WhatsApp o Telegram."
 }
