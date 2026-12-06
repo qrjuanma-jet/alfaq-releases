@@ -1,6 +1,6 @@
 {
-  "versionCode": 33,
-  "versionName": "3.1.1",
-  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.1.1/AlfaQ.apk",
-  "changelog": "Selector de subtítulos en Español e Inglés (vídeo + Internet) al pulsar CC en VLC."
+  "versionCode": 34,
+  "versionName": "3.1.2",
+  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.1.2/AlfaQ.apk",
+  "changelog": "Compatibilidad total con Google TV (32-bit y 64-bit) + LibVLC + subtítulos Español/Inglés."
 }
