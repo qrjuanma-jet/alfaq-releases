@@ -1,8 +1,8 @@
 {
-  "versionCode": 37,
-  "versionName": "3.3.0",
-  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.3.0/AlfaQ-arm64.apk",
-  "apkUrlArm64": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.3.0/AlfaQ-arm64.apk",
-  "apkUrlArm32": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.3.0/AlfaQ-arm32.apk",
-  "changelog": "Nuevo envío e instalación automática en Google TV por ADB Wi-Fi desde el botón Compartir."
+  "versionCode": 38,
+  "versionName": "3.3.1",
+  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.3.1/AlfaQ-arm64.apk",
+  "apkUrlArm64": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.3.1/AlfaQ-arm64.apk",
+  "apkUrlArm32": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.3.1/AlfaQ-arm32.apk",
+  "changelog": "Motor P2P multi-proveedor en paralelo (Torrentio + TorrentsCSV + Knaben + Apibay) para encontrar fuentes siempre en Google TV y móvil."
 }
