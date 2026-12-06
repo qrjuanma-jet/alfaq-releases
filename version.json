@@ -1,6 +1,8 @@
 {
-  "versionCode": 35,
-  "versionName": "3.1.3",
-  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.1.3/AlfaQ.apk",
-  "changelog": "Arreglo de certificados SSL en Google TV para encontrar fuentes P2P y subtítulos sin errores."
+  "versionCode": 36,
+  "versionName": "3.2.0",
+  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.2.0/AlfaQ-arm64.apk",
+  "apkUrlArm64": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.2.0/AlfaQ-arm64.apk",
+  "apkUrlArm32": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.2.0/AlfaQ-arm32.apk",
+  "changelog": "APKs optimizadas por dispositivo (Google TV arm32 80MB y Móvil arm64 87MB) + Instalador inteligente."
 }
