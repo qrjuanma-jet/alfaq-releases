@@ -1,6 +1,6 @@
 {
-  "versionCode": 30,
-  "versionName": "3.0.0",
-  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.0.0/AlfaQ.apk",
-  "changelog": "Motor LibVLC integrado (buffer y reproducción estable), APK optimizada arm64, prueba de 7 días y activación por 1 año."
+  "versionCode": 31,
+  "versionName": "3.0.1",
+  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.0.1/AlfaQ.apk",
+  "changelog": "Google Cast nativo (detección automática mDNS/DNS-SD de Chromecast y Android TV en Wi-Fi) + cabecera limpia."
 }
