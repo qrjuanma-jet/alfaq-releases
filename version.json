@@ -1,8 +1,8 @@
 {
-  "versionCode": 36,
-  "versionName": "3.2.0",
-  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.2.0/AlfaQ-arm64.apk",
-  "apkUrlArm64": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.2.0/AlfaQ-arm64.apk",
-  "apkUrlArm32": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.2.0/AlfaQ-arm32.apk",
-  "changelog": "APKs optimizadas por dispositivo (Google TV arm32 80MB y Móvil arm64 87MB) + Instalador inteligente."
+  "versionCode": 37,
+  "versionName": "3.3.0",
+  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.3.0/AlfaQ-arm64.apk",
+  "apkUrlArm64": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.3.0/AlfaQ-arm64.apk",
+  "apkUrlArm32": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.3.0/AlfaQ-arm32.apk",
+  "changelog": "Nuevo envío e instalación automática en Google TV por ADB Wi-Fi desde el botón Compartir."
 }
