@@ -1,8 +1,8 @@
 {
-  "versionCode": 39,
-  "versionName": "3.3.2",
-  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.3.2/AlfaQ-arm64.apk",
-  "apkUrlArm64": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.3.2/AlfaQ-arm64.apk",
-  "apkUrlArm32": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.3.2/AlfaQ-arm32.apk",
-  "changelog": "Motor P2P ultrarrápido nativo en Kotlin para Google TV y móvil (soluciona timeouts y falta de fuentes), subtítulos activados automáticamente por defecto con el 1er resultado y botón CC ON/OFF en la pantalla principal."
+  "versionCode": 40,
+  "versionName": "3.3.3",
+  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.3.3/AlfaQ-arm64.apk",
+  "apkUrlArm64": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.3.3/AlfaQ-arm64.apk",
+  "apkUrlArm32": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.3.3/AlfaQ-arm32.apk",
+  "changelog": "Subtítulos automáticos siempre en Inglés por defecto + navegación completa con mando de Google TV y marco de foco amarillo visible en todos los controles del reproductor."
 }
