@@ -1,6 +1,6 @@
 {
-  "versionCode": 31,
-  "versionName": "3.0.1",
-  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.0.1/AlfaQ.apk",
-  "changelog": "Google Cast nativo (detección automática mDNS/DNS-SD de Chromecast y Android TV en Wi-Fi) + cabecera limpia."
+  "versionCode": 32,
+  "versionName": "3.1.0",
+  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.1.0/AlfaQ.apk",
+  "changelog": "Subtítulos automáticos desde Internet (.srt Español/Inglés) para películas y series directamente en LibVLC."
 }
