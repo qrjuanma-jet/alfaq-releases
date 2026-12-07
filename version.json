@@ -1,8 +1,8 @@
 {
-  "versionCode": 40,
-  "versionName": "3.3.3",
-  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.3.3/AlfaQ-arm64.apk",
-  "apkUrlArm64": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.3.3/AlfaQ-arm64.apk",
-  "apkUrlArm32": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.3.3/AlfaQ-arm32.apk",
-  "changelog": "Subtítulos automáticos siempre en Inglés por defecto + navegación completa con mando de Google TV y marco de foco amarillo visible en todos los controles del reproductor."
+  "versionCode": 41,
+  "versionName": "3.3.4",
+  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.3.4/AlfaQ-arm64.apk",
+  "apkUrlArm64": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.3.4/AlfaQ-arm64.apk",
+  "apkUrlArm32": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.3.4/AlfaQ-arm32.apk",
+  "changelog": "Interfaz más limpia: eliminada la pestaña 'Canales Alfa' de la pantalla principal."
 }
