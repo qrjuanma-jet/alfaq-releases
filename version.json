@@ -1,8 +1,8 @@
 {
-  "versionCode": 41,
-  "versionName": "3.3.4",
-  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.3.4/AlfaQ-arm64.apk",
-  "apkUrlArm64": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.3.4/AlfaQ-arm64.apk",
-  "apkUrlArm32": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.3.4/AlfaQ-arm32.apk",
-  "changelog": "Interfaz más limpia: eliminada la pestaña 'Canales Alfa' de la pantalla principal."
+  "versionCode": 42,
+  "versionName": "3.3.5",
+  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.3.5/AlfaQ-arm64.apk",
+  "apkUrlArm64": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.3.5/AlfaQ-arm64.apk",
+  "apkUrlArm32": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.3.5/AlfaQ-arm32.apk",
+  "changelog": "Nuevo orden de pestañas (Para Ti, Mis Favoritos, Películas, Series...) y sello automático '✓ Ya Visto' en listas, temporadas y episodios para controlar fácilmente los vistos y pendientes."
 }
