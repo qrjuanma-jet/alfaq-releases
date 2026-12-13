@@ -1,8 +1,8 @@
 {
-  "versionCode": 45,
-  "versionName": "3.3.8",
-  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.3.8/AlfaQ-arm64.apk",
-  "apkUrlArm64": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.3.8/AlfaQ-arm64.apk",
-  "apkUrlArm32": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.3.8/AlfaQ-arm32.apk",
-  "changelog": "Selección inteligente de pista de audio: prioriza Castellano/Español/Latino según el filtro y cambia automáticamente a Inglés si no hay español (evitando italiano, francés o portugués), con subtítulos automáticos siempre en inglés."
+  "versionCode": 46,
+  "versionName": "3.3.9",
+  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.3.9/AlfaQ-arm64.apk",
+  "apkUrlArm64": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.3.9/AlfaQ-arm64.apk",
+  "apkUrlArm32": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.3.9/AlfaQ-arm32.apk",
+  "changelog": "Audio inteligente (Castellano/Español/Latino -> automático a Inglés si no hay español, evitando italiano/francés/portugués) y subtítulos automáticos en Inglés SOLO cuando el audio no está en español (si reproduce en español, no activa subtítulos)."
 }
