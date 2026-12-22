@@ -1,8 +1,8 @@
 {
-  "versionCode": 46,
-  "versionName": "3.3.9",
-  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.3.9/AlfaQ-arm64.apk",
-  "apkUrlArm64": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.3.9/AlfaQ-arm64.apk",
-  "apkUrlArm32": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.3.9/AlfaQ-arm32.apk",
-  "changelog": "Audio inteligente (Castellano/Español/Latino -> automático a Inglés si no hay español, evitando italiano/francés/portugués) y subtítulos automáticos en Inglés SOLO cuando el audio no está en español (si reproduce en español, no activa subtítulos)."
+  "versionCode": 47,
+  "versionName": "3.4.0",
+  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.4.0/AlfaQ-arm64.apk",
+  "apkUrlArm64": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.4.0/AlfaQ-arm64.apk",
+  "apkUrlArm32": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.4.0/AlfaQ-arm32.apk",
+  "changelog": "Mantén pulsado cualquier episodio o película para guardarlo offline (pestaña 'Guardados'), nuevos filtros por plataforma/productora (Ahora en cines, Netflix, Apple TV+, Prime Video, Disney+, Max, Movistar+, SkyShowtime, Filmin) ordenados de más novedad a menos novedad, y mejoras de búsqueda sin acentos para series españolas."
 }
