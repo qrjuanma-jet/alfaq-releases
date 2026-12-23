@@ -1,8 +1,8 @@
 {
-  "versionCode": 47,
-  "versionName": "3.4.0",
-  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.4.0/AlfaQ-arm64.apk",
-  "apkUrlArm64": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.4.0/AlfaQ-arm64.apk",
-  "apkUrlArm32": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.4.0/AlfaQ-arm32.apk",
-  "changelog": "Mantén pulsado cualquier episodio o película para guardarlo offline (pestaña 'Guardados'), nuevos filtros por plataforma/productora (Ahora en cines, Netflix, Apple TV+, Prime Video, Disney+, Max, Movistar+, SkyShowtime, Filmin) ordenados de más novedad a menos novedad, y mejoras de búsqueda sin acentos para series españolas."
+  "versionCode": 48,
+  "versionName": "3.5.0",
+  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.5.0/AlfaQ-arm64.apk",
+  "apkUrlArm64": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.5.0/AlfaQ-arm64.apk",
+  "apkUrlArm32": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.5.0/AlfaQ-arm32.apk",
+  "changelog": "Barra de logos de operadoras en inicio (Cines, Netflix, Apple TV+, Prime, Disney+, Max, Movistar+, SkyShowtime, Filmin), botón especial '📺 Cadenas TV' (La 1, La 2, A3, Cuatro, Telecinco, laSexta, Divinity, DKISS, SYFY, Historia, FOX...) con novedades y éxitos (Ambas/Pelis/Series), corazón 'Me gusta' en cada carátula para personalizar 'Para Ti', y botón 🇪🇸 arriba para forzar modo Solo Español sin subtítulos."
 }
