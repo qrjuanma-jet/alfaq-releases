@@ -1,8 +1,8 @@
 {
-  "versionCode": 55,
-  "versionName": "3.6.0",
-  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.6.0/AlfaQ-arm64.apk",
-  "apkUrlArm64": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.6.0/AlfaQ-arm64.apk",
-  "apkUrlArm32": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.6.0/AlfaQ-arm32.apk",
-  "changelog": "Integrado Peerflix (Stremio español: MejorTorrent, DonTorrent, EliteTorrent, DivxTotal, GranTorrent, Wolfmax4K, PelisPanda) + Torrentio ampliado a 80 streams + Knaben/TorrentsCSV/TPB/EZTV + filtro estricto 🇪🇸 Solo Castellano."
+  "versionCode": 56,
+  "versionName": "3.6.1",
+  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.6.1/AlfaQ-arm64.apk",
+  "apkUrlArm64": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.6.1/AlfaQ-arm64.apk",
+  "apkUrlArm32": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.6.1/AlfaQ-arm32.apk",
+  "changelog": "Motor inteligente en tiempo real para el catálogo real en España de Netflix, Prime Video, Apple TV+, Disney+, Max, Movistar+, SkyShowtime y Filmin (JustWatch ES + TMDB flatrate) y nuevo botón de micrófono a la izquierda del buscador sin abrir el teclado en pantalla."
 }
