@@ -1,8 +1,8 @@
 {
-  "versionCode": 71,
-  "versionName": "3.8.7",
-  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.7/AlfaQ-arm64.apk",
-  "apkUrlArm64": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.7/AlfaQ-arm64.apk",
-  "apkUrlArm32": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.7/AlfaQ-arm32.apk",
-  "changelog": "Corregido el cierre inesperado que devolvía a las carátulas al activar el doblaje durante la reproducción (eliminada la segunda instancia nativa de LibVLC que chocaba en memoria y blindado AudioTrack PCM + pipeline)."
+  "versionCode": 72,
+  "versionName": "3.8.8",
+  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.8/AlfaQ-arm64.apk",
+  "apkUrlArm64": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.8/AlfaQ-arm64.apk",
+  "apkUrlArm32": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.8/AlfaQ-arm32.apk",
+  "changelog": "Corregido el cierre inesperado al activar el doblaje durante la reproducción: TextToSpeech.init() ahora se ejecuta siempre en el hilo principal (Dispatchers.Main) en lugar de Dispatchers.IO, evitando el fallo de Looper en Android / Google TV."
 }
