@@ -1,8 +1,8 @@
 {
-  "versionCode": 62,
-  "versionName": "3.7.1",
-  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.7.1/AlfaQ-arm64.apk",
-  "apkUrlArm64": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.7.1/AlfaQ-arm64.apk",
-  "apkUrlArm32": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.7.1/AlfaQ-arm32.apk",
-  "changelog": "Motor de voz en Castellano (es-ES) integrado directamente en AlfaQ para Google TV (funciona aunque el TV no tenga paquetes de voz TTS instalados), diferenciación H/M y entonación en clips MP3 mediante PlaybackParams, corrección de la carrera con subtítulos incrustados MKV y eliminación del bloqueo P2P al analizar audio en streaming."
+  "versionCode": 63,
+  "versionName": "3.7.2",
+  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.7.2/AlfaQ-arm64.apk",
+  "apkUrlArm64": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.7.2/AlfaQ-arm64.apk",
+  "apkUrlArm32": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.7.2/AlfaQ-arm32.apk",
+  "changelog": "Optimización ligera del doblaje para Google TV: elimina la congelación de imagen al quitar el segundo reproductor síncrono y PlaybackParams que competían con LibVLC, usa TTS.speak() directo (<1% CPU) o prepareAsync() para MP3 integrado, y suaviza el tono para evitar voz robótica."
 }
