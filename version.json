@@ -1,8 +1,8 @@
 {
-  "versionCode": 49,
-  "versionName": "3.5.1",
-  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.5.1/AlfaQ-arm64.apk",
-  "apkUrlArm64": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.5.1/AlfaQ-arm64.apk",
-  "apkUrlArm32": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.5.1/AlfaQ-arm32.apk",
-  "changelog": "Corregido el audio mudo en series en Google TV: desactivado el HDMI passthrough (--no-spdif) para decodificar siempre pistas Dolby Digital Plus / E-AC3 / AC3 / DTS a PCM estéreo limpio."
+  "versionCode": 50,
+  "versionName": "3.5.2",
+  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.5.2/AlfaQ-arm64.apk",
+  "apkUrlArm64": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.5.2/AlfaQ-arm64.apk",
+  "apkUrlArm32": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.5.2/AlfaQ-arm32.apk",
+  "changelog": "Marco de foco amarillo brillante (#FFD740) y ligero zoom en el botón Reproducir / Ver temporadas y todos los botones de la ficha de detalle para ver claramente la selección con el mando de Google TV."
 }
