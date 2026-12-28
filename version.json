@@ -1,8 +1,8 @@
 {
-  "versionCode": 67,
-  "versionName": "3.8.3",
-  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.3/AlfaQ-arm64.apk",
-  "apkUrlArm64": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.3/AlfaQ-arm64.apk",
-  "apkUrlArm32": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.3/AlfaQ-arm32.apk",
-  "changelog": "Nuevo botón '🔍 Buscar similares' en la ficha de cada película o serie (muestra hasta 30 carátulas similares/recomendadas con navegación Atrás) y corrección del borrado de descargas EN ESPERA en Guardados."
+  "versionCode": 68,
+  "versionName": "3.8.4",
+  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.4/AlfaQ-arm64.apk",
+  "apkUrlArm64": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.4/AlfaQ-arm64.apk",
+  "apkUrlArm32": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.4/AlfaQ-arm32.apk",
+  "changelog": "Mejora del búfer P2P y estabilidad de reproducción: caché VLC ampliada a 9s, ventana escalonada de piezas (máxima prioridad a las 3 inmediatas en vez de 35 a la vez), progreso real basado en piezas iniciales y watchdog de arranque para cambiar automáticamente si una fuente se queda colgada antes de empezar."
 }
