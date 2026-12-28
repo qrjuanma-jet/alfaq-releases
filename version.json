@@ -1,8 +1,8 @@
 {
-  "versionCode": 61,
-  "versionName": "3.7.0",
-  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.7.0/AlfaQ-arm64.apk",
-  "apkUrlArm64": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.7.0/AlfaQ-arm64.apk",
-  "apkUrlArm32": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.7.0/AlfaQ-arm32.apk",
-  "changelog": "Nuevo sistema de Doblaje Instantáneo al Castellano multi-idioma con motor Google (Google Translate + Google TTS es-ES), detección automática de voz masculina/femenina (Pitch F0) y entonación/energía (susurro, grito, pregunta, drama), Audio Ducking cinematográfico y activación automática transparente en modo 🇪🇸 SOLO cuando no hay fuente nativa en castellano."
+  "versionCode": 62,
+  "versionName": "3.7.1",
+  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.7.1/AlfaQ-arm64.apk",
+  "apkUrlArm64": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.7.1/AlfaQ-arm64.apk",
+  "apkUrlArm32": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.7.1/AlfaQ-arm32.apk",
+  "changelog": "Motor de voz en Castellano (es-ES) integrado directamente en AlfaQ para Google TV (funciona aunque el TV no tenga paquetes de voz TTS instalados), diferenciación H/M y entonación en clips MP3 mediante PlaybackParams, corrección de la carrera con subtítulos incrustados MKV y eliminación del bloqueo P2P al analizar audio en streaming."
 }
