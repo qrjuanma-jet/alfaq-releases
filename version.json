@@ -1,8 +1,8 @@
 {
-  "versionCode": 50,
-  "versionName": "3.5.2",
-  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.5.2/AlfaQ-arm64.apk",
-  "apkUrlArm64": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.5.2/AlfaQ-arm64.apk",
-  "apkUrlArm32": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.5.2/AlfaQ-arm32.apk",
-  "changelog": "Marco de foco amarillo brillante (#FFD740) y ligero zoom en el botón Reproducir / Ver temporadas y todos los botones de la ficha de detalle para ver claramente la selección con el mando de Google TV."
+  "versionCode": 52,
+  "versionName": "3.5.4",
+  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.5.4/AlfaQ-arm64.apk",
+  "apkUrlArm64": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.5.4/AlfaQ-arm64.apk",
+  "apkUrlArm32": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.5.4/AlfaQ-arm32.apk",
+  "changelog": "Carátulas completas sin recortar rostros (fitCenter manteniendo el mismo espacio), modo 🇪🇸 Solo Español estricto con aviso para ampliar a Inglés, envío a televisores Philips Titan OS (DLNA Wi-Fi + Miracast) y foco amarillo brillante en los botones de la ficha de detalle."
 }
