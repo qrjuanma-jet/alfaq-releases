@@ -1,8 +1,8 @@
 {
-  "versionCode": 65,
-  "versionName": "3.8.1",
-  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.1/AlfaQ-arm64.apk",
-  "apkUrlArm64": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.1/AlfaQ-arm64.apk",
-  "apkUrlArm32": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.1/AlfaQ-arm32.apk",
-  "changelog": "Cuando no está activado el modo 🇪🇸 SOLO ESPAÑOL, el doblaje al castellano permanece desactivado por defecto y sin mostrar preguntas automáticas (solo se activa si el usuario lo enciende manualmente desde el botón 🎙 o en modo 🇪🇸 SOLO)."
+  "versionCode": 67,
+  "versionName": "3.8.3",
+  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.3/AlfaQ-arm64.apk",
+  "apkUrlArm64": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.3/AlfaQ-arm64.apk",
+  "apkUrlArm32": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.3/AlfaQ-arm32.apk",
+  "changelog": "Nuevo botón '🔍 Buscar similares' en la ficha de cada película o serie (muestra hasta 30 carátulas similares/recomendadas con navegación Atrás) y corrección del borrado de descargas EN ESPERA en Guardados."
 }
