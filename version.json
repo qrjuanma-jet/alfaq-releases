@@ -1,8 +1,8 @@
 {
-  "versionCode": 63,
-  "versionName": "3.7.2",
-  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.7.2/AlfaQ-arm64.apk",
-  "apkUrlArm64": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.7.2/AlfaQ-arm64.apk",
-  "apkUrlArm32": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.7.2/AlfaQ-arm32.apk",
-  "changelog": "Optimización ligera del doblaje para Google TV: elimina la congelación de imagen al quitar el segundo reproductor síncrono y PlaybackParams que competían con LibVLC, usa TTS.speak() directo (<1% CPU) o prepareAsync() para MP3 integrado, y suaviza el tono para evitar voz robótica."
+  "versionCode": 64,
+  "versionName": "3.8.0",
+  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.0/AlfaQ-arm64.apk",
+  "apkUrlArm64": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.0/AlfaQ-arm64.apk",
+  "apkUrlArm32": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.0/AlfaQ-arm32.apk",
+  "changelog": "Nuevo motor ligero 'Espejo de Onda en Vivo' para Google TV: retrasa ~4.5s el arranque para leer por adelantado la onda de sonido real de los actores (sonda solo-audio), mide su curva de entonación (F0), dinámica de volumen y espectro de 3 bandas, y ecualiza/moldea en vivo (WSOLA + Biquad EQ) la onda PCM del sintetizador sobre un único AudioTrack + filtro Voice-Band EQ de 10 bandas en LibVLC."
 }
