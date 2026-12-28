@@ -1,8 +1,8 @@
 {
-  "versionCode": 53,
-  "versionName": "3.5.5",
-  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.5.5/AlfaQ-arm64.apk",
-  "apkUrlArm64": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.5.5/AlfaQ-arm64.apk",
-  "apkUrlArm32": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.5.5/AlfaQ-arm32.apk",
-  "changelog": "Ahora al pulsar el botón de la versión arriba a la derecha aparece como primer apartado la Actualización OTA para poder actualizar en cualquier momento aunque antes se haya pulsado 'Más tarde'."
+  "versionCode": 54,
+  "versionName": "3.5.6",
+  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.5.6/AlfaQ-arm64.apk",
+  "apkUrlArm64": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.5.6/AlfaQ-arm64.apk",
+  "apkUrlArm32": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.5.6/AlfaQ-arm32.apk",
+  "changelog": "Corregido el filtro estricto 🇪🇸 Solo Castellano/Español (ya no cuela torrents en inglés de Torrentio ni latino cuando está activada la bandera 🇪🇸) y prioridad de pista de audio Castellano -> Español -> Inglés."
 }
