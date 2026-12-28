@@ -1,8 +1,8 @@
 {
-  "versionCode": 60,
-  "versionName": "3.6.5",
-  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.6.5/AlfaQ-arm64.apk",
-  "apkUrlArm64": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.6.5/AlfaQ-arm64.apk",
-  "apkUrlArm32": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.6.5/AlfaQ-arm32.apk",
-  "changelog": "Almacenamiento USB y carpeta compartida de Windows (SMB) con guía clara para Windows 10/11 usando tu propio usuario y contraseña de Windows, limpiador de dispositivo para Google TV y descarga de series completas con comprobación previa de espacio."
+  "versionCode": 61,
+  "versionName": "3.7.0",
+  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.7.0/AlfaQ-arm64.apk",
+  "apkUrlArm64": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.7.0/AlfaQ-arm64.apk",
+  "apkUrlArm32": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.7.0/AlfaQ-arm32.apk",
+  "changelog": "Nuevo sistema de Doblaje Instantáneo al Castellano multi-idioma con motor Google (Google Translate + Google TTS es-ES), detección automática de voz masculina/femenina (Pitch F0) y entonación/energía (susurro, grito, pregunta, drama), Audio Ducking cinematográfico y activación automática transparente en modo 🇪🇸 SOLO cuando no hay fuente nativa en castellano."
 }
