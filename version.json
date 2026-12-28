@@ -1,8 +1,8 @@
 {
-  "versionCode": 68,
-  "versionName": "3.8.4",
-  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.4/AlfaQ-arm64.apk",
-  "apkUrlArm64": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.4/AlfaQ-arm64.apk",
-  "apkUrlArm32": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.4/AlfaQ-arm32.apk",
-  "changelog": "Mejora del búfer P2P y estabilidad de reproducción: caché VLC ampliada a 9s, ventana escalonada de piezas (máxima prioridad a las 3 inmediatas en vez de 35 a la vez), progreso real basado en piezas iniciales y watchdog de arranque para cambiar automáticamente si una fuente se queda colgada antes de empezar."
+  "versionCode": 69,
+  "versionName": "3.8.5",
+  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.5/AlfaQ-arm64.apk",
+  "apkUrlArm64": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.5/AlfaQ-arm64.apk",
+  "apkUrlArm32": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.5/AlfaQ-arm32.apk",
+  "changelog": "Cambio inteligente de fuente basado en semillas, pares y velocidad real de descarga (en lugar de un temporizador fijo de 15s): mantiene la fuente mientras siga bajando datos y solo cambia si realmente se queda sin flujo o sin semillas."
 }
