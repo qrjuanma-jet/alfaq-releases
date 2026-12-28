@@ -1,8 +1,8 @@
 {
-  "versionCode": 72,
-  "versionName": "3.8.8",
-  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.8/AlfaQ-arm64.apk",
-  "apkUrlArm64": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.8/AlfaQ-arm64.apk",
-  "apkUrlArm32": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.8/AlfaQ-arm32.apk",
-  "changelog": "Corregido el cierre inesperado al activar el doblaje durante la reproducción: TextToSpeech.init() ahora se ejecuta siempre en el hilo principal (Dispatchers.Main) en lugar de Dispatchers.IO, evitando el fallo de Looper en Android / Google TV."
+  "versionCode": 73,
+  "versionName": "3.8.9",
+  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.9/AlfaQ-arm64.apk",
+  "apkUrlArm64": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.9/AlfaQ-arm64.apk",
+  "apkUrlArm32": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.9/AlfaQ-arm32.apk",
+  "changelog": "Auditoría profunda de estabilidad del doblaje en reproducción activa (Google TV arm32): eliminado setEqualizer() nativo en caliente sobre LibVLC, eliminadas todas las llamadas JNI concurrentes a mediaPlayer desde hilos secundarios (reloj atómico interpolado en memoria), y unificado AudioAttributes a CONTENT_TYPE_MUSIC en AudioTrack."
 }
