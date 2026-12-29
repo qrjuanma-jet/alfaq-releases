@@ -1,8 +1,8 @@
 {
-  "versionCode": 74,
-  "versionName": "3.8.10",
-  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.10/AlfaQ-arm64.apk",
-  "apkUrlArm64": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.10/AlfaQ-arm64.apk",
-  "apkUrlArm32": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.10/AlfaQ-arm32.apk",
-  "changelog": "Corregido error al iniciar doblaje (Cannot coerce value to an empty range) causado por subtítulos de diálogo doble muy cortos (<700 ms) en SrtCueParser."
+  "versionCode": 75,
+  "versionName": "3.8.11",
+  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.11/AlfaQ-arm64.apk",
+  "apkUrlArm64": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.11/AlfaQ-arm64.apk",
+  "apkUrlArm32": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.11/AlfaQ-arm32.apk",
+  "changelog": "Añadido selector de modo de voz en el menú de doblaje: Auto (guiones), Femenina, Masculina y Auto voz bebés (guiones + voz aguda imitando bebés). Se guarda la preferencia y se aplica al instante a las siguientes frases."
 }
