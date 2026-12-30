@@ -1,8 +1,8 @@
 {
-  "versionCode": 78,
-  "versionName": "3.8.14",
-  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.14/AlfaQ-arm64.apk",
-  "apkUrlArm64": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.14/AlfaQ-arm64.apk",
-  "apkUrlArm32": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.14/AlfaQ-arm32.apk",
-  "changelog": "Conectado el QR y la verificación mensual Ko-fi a https://ko-fi.com/jetbulary y al Worker compartido (jetbulary-live-proxy.qrjuanma.workers.dev) reconociendo códigos ALF-XXXXX para desbloquear AlfaQ durante 30 días."
+  "versionCode": 80,
+  "versionName": "3.8.16",
+  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.16/AlfaQ-arm64.apk",
+  "apkUrlArm64": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.16/AlfaQ-arm64.apk",
+  "apkUrlArm32": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.16/AlfaQ-arm32.apk",
+  "changelog": "Mejoras en la verificación y recuperación de activaciones de Ko-fi en el Worker compartido."
 }
