@@ -1,8 +1,8 @@
 {
-  "versionCode": 81,
-  "versionName": "3.8.17",
-  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.17/AlfaQ-arm64.apk",
-  "apkUrlArm64": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.17/AlfaQ-arm64.apk",
-  "apkUrlArm32": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.17/AlfaQ-arm32.apk",
-  "changelog": "Compatibilidad directa con el Worker de Jetbulary utilizando códigos JET-XXXXX para la activación y verificación de Ko-fi."
+  "versionCode": 82,
+  "versionName": "3.8.18",
+  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.18/AlfaQ-arm64.apk",
+  "apkUrlArm64": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.18/AlfaQ-arm64.apk",
+  "apkUrlArm32": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.18/AlfaQ-arm32.apk",
+  "changelog": "AlfaQ pasa a ser completamente gratuita, ilimitada y sin ánimo de lucro. Eliminados todos los límites diarios, licencias, códigos de activación y avisos de Ko-fi. Su único objetivo es ordenar enlaces disponibles en la web."
 }
