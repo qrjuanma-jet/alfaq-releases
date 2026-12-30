@@ -1,8 +1,8 @@
 {
-  "versionCode": 77,
-  "versionName": "3.8.13",
-  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.13/AlfaQ-arm64.apk",
-  "apkUrlArm64": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.13/AlfaQ-arm64.apk",
-  "apkUrlArm32": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.13/AlfaQ-arm32.apk",
-  "changelog": "Añadido contador superior en la página principal con límite gratuito diario de 2 horas (sin overlay sobre el vídeo en reproducción) y diálogo de apoyo en Ko-fi con código QR para https://ko-fi.com/alfaq, código de dispositivo ALF-XXXXX y desbloqueo mensual de 30 días. Ocultado el botón de compartir pantalla / Cast en Google TV y Android TV (solo visible en móvil/tablet)."
+  "versionCode": 78,
+  "versionName": "3.8.14",
+  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.14/AlfaQ-arm64.apk",
+  "apkUrlArm64": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.14/AlfaQ-arm64.apk",
+  "apkUrlArm32": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.14/AlfaQ-arm32.apk",
+  "changelog": "Conectado el QR y la verificación mensual Ko-fi a https://ko-fi.com/jetbulary y al Worker compartido (jetbulary-live-proxy.qrjuanma.workers.dev) reconociendo códigos ALF-XXXXX para desbloquear AlfaQ durante 30 días."
 }
