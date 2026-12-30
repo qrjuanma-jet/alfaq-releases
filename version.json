@@ -1,8 +1,8 @@
 {
-  "versionCode": 80,
-  "versionName": "3.8.16",
-  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.16/AlfaQ-arm64.apk",
-  "apkUrlArm64": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.16/AlfaQ-arm64.apk",
-  "apkUrlArm32": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.16/AlfaQ-arm32.apk",
-  "changelog": "Mejoras en la verificación y recuperación de activaciones de Ko-fi en el Worker compartido."
+  "versionCode": 81,
+  "versionName": "3.8.17",
+  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.17/AlfaQ-arm64.apk",
+  "apkUrlArm64": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.17/AlfaQ-arm64.apk",
+  "apkUrlArm32": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.17/AlfaQ-arm32.apk",
+  "changelog": "Compatibilidad directa con el Worker de Jetbulary utilizando códigos JET-XXXXX para la activación y verificación de Ko-fi."
 }
