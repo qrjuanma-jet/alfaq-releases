@@ -1,8 +1,8 @@
 {
-  "versionCode": 82,
-  "versionName": "3.8.18",
-  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.18/AlfaQ-arm64.apk",
-  "apkUrlArm64": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.18/AlfaQ-arm64.apk",
-  "apkUrlArm32": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.18/AlfaQ-arm32.apk",
-  "changelog": "AlfaQ pasa a ser completamente gratuita, ilimitada y sin ánimo de lucro. Eliminados todos los límites diarios, licencias, códigos de activación y avisos de Ko-fi. Su único objetivo es ordenar enlaces disponibles en la web."
+  "versionCode": 83,
+  "versionName": "3.8.19",
+  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.19/AlfaQ-arm64.apk",
+  "apkUrlArm64": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.19/AlfaQ-arm64.apk",
+  "apkUrlArm32": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.19/AlfaQ-arm32.apk",
+  "changelog": "Corregido el desfase de audio/vídeo al enviar a TVs Philips Titan OS por DLNA: añadidas cabeceras DLNA de streaming (transferMode, contentFeatures, realTimeInfo, keep-alive), tamaño real Content-Length en peticiones HEAD, detección real de MIME por HEAD antes de lanzar la TV y opción Re-sincronizar audio/vídeo en TV en el menú de envío."
 }
