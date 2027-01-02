@@ -1,8 +1,8 @@
 {
-  "versionCode": 84,
-  "versionName": "3.8.20",
-  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.20/AlfaQ-arm64.apk",
-  "apkUrlArm64": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.20/AlfaQ-arm64.apk",
-  "apkUrlArm32": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.20/AlfaQ-arm32.apk",
-  "changelog": "Añadido filtro por Actor / Actriz (películas y series) en Filtros con texto predictivo en vivo desde TMDB. Añadido también autocompletado predictivo instantáneo en la barra principal de búsqueda y en el campo Año de Filtros."
+  "versionCode": 85,
+  "versionName": "3.8.21",
+  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.21/AlfaQ-arm64.apk",
+  "apkUrlArm64": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.21/AlfaQ-arm64.apk",
+  "apkUrlArm32": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.21/AlfaQ-arm32.apk",
+  "changelog": "Corregido fallo del teclado en pantalla tras usar la búsqueda por voz: ahora se reconecta el servicio de teclado (IME) al volver del micrófono y se fuerza su apertura al pulsar o enfocar la barra de búsqueda y los campos Actor/Año en Filtros."
 }
