@@ -1,8 +1,8 @@
 {
-  "versionCode": 83,
-  "versionName": "3.8.19",
-  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.19/AlfaQ-arm64.apk",
-  "apkUrlArm64": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.19/AlfaQ-arm64.apk",
-  "apkUrlArm32": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.19/AlfaQ-arm32.apk",
-  "changelog": "Corregido el desfase de audio/vídeo al enviar a TVs Philips Titan OS por DLNA: añadidas cabeceras DLNA de streaming (transferMode, contentFeatures, realTimeInfo, keep-alive), tamaño real Content-Length en peticiones HEAD, detección real de MIME por HEAD antes de lanzar la TV y opción Re-sincronizar audio/vídeo en TV en el menú de envío."
+  "versionCode": 84,
+  "versionName": "3.8.20",
+  "apkUrl": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.20/AlfaQ-arm64.apk",
+  "apkUrlArm64": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.20/AlfaQ-arm64.apk",
+  "apkUrlArm32": "https://github.com/qrjuanma-jet/alfaq-releases/releases/download/v3.8.20/AlfaQ-arm32.apk",
+  "changelog": "Añadido filtro por Actor / Actriz (películas y series) en Filtros con texto predictivo en vivo desde TMDB. Añadido también autocompletado predictivo instantáneo en la barra principal de búsqueda y en el campo Año de Filtros."
 }
